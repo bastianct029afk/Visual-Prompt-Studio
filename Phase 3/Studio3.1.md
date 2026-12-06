@@ -7,7 +7,7 @@ This image was inspired by Michelangelo's David
 
 
 
-Create a image of ancient Egypt stone sarcophagus sculpture inside a pyramid tomb for a Pharaoh. The tomb should be made of smooth polished alabaster and granite with hieroglyphs on the walls depicting the life of the Pharaoh inside. The sarcophagus should golden and ornate with precious gems and stones. There should be large vertical pillars to give the composition a sense of authority. Make the light dramatic like its coming from a torch.
+Create a image of ancient Egypt stone sarcophagus sculpture inside a pyramid tomb for a Pharaoh. The tomb should be made of smooth polished alabaster and granite with hieroglyphs on the walls depicting the life of the Pharaoh inside. The sarcophagus should golden and ornate with precious gems and stones. There should be large vertical pillars to give the composition a sense of authority. Make the lighting dramatic like its coming from a torch.
 
 Art and the afterlife
 <img width="1672" height="941" alt="Golden Sarcophagus in an Egyptian Tomb" src="https://github.com/user-attachments/assets/db2e61aa-0feb-4040-9a3d-721d66e0d7d9" />
